@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as p,ag as t}from"./chunks/framework.BKX39Ni7.js";const o=JSON.parse('{"title":"简介","description":"","frontmatter":{},"headers":[],"relativePath":"start/intro.md","filePath":"start/intro.md"}'),n={name:"start/intro.md"};function e(l,s,h,k,r,d){return p(),a("div",null,s[0]||(s[0]=[t("",54)]))}const y=i(n,[["render",e]]);export{o as __pageData,y as default};

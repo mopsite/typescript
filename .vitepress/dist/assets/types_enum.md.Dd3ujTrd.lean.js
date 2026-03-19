@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as n,ag as h}from"./chunks/framework.BKX39Ni7.js";const g=JSON.parse('{"title":"枚举类型","description":"","frontmatter":{},"headers":[],"relativePath":"types/enum.md","filePath":"types/enum.md"}'),p={name:"types/enum.md"};function l(k,s,t,e,d,E){return n(),a("div",null,s[0]||(s[0]=[h("",93)]))}const y=i(p,[["render",l]]);export{g as __pageData,y as default};
