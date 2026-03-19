@@ -1,0 +1,1 @@
+import{_ as s,c as o,o as p,ag as c}from"./chunks/framework.BKX39Ni7.js";const k=JSON.parse('{"title":"命令行编译器","description":"","frontmatter":{},"headers":[],"relativePath":"others/tsc.md","filePath":"others/tsc.md"}'),i={name:"others/tsc.md"};function d(a,e,t,n,l,r){return p(),o("div",null,e[0]||(e[0]=[c("",84)]))}const F=s(i,[["render",d]]);export{k as __pageData,F as default};
